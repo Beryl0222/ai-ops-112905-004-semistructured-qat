@@ -8,6 +8,7 @@
   },
   "scripts": {
     "test": "node --test",
-    "inspect": "node src/inspect.mjs data/scene.json"
+    "inspect": "node src/inspect.mjs data/scene.json",
+    "train": "node src/train.mjs data/scene.json data/variant.json"
   }
 }
